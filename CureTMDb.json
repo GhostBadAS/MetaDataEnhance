@@ -1,0 +1,38 @@
+{
+  "101172": {
+    "name": "吞噬星空",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "第 1 季",
+        "episode_count": 26
+      },
+      {
+        "season_number": 2,
+        "name": "第 2 季",
+        "episode_count": 26
+      },
+      {
+        "season_number": 3,
+        "name": "第 3 季",
+        "episode_count": 33
+      },
+      {
+        "season_number": 4,
+        "name": "第 4 季",
+        "episode_count": 51
+      },
+      {
+        "season_number": 5,
+        "name": "第 5 季",
+        "episode_count": 20
+      },
+      {
+        "season_number": 6,
+        "name": "第 6 季",
+        "episode_count": 52
+      }
+    ]
+  }
+}
+
